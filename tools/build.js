@@ -6,7 +6,7 @@ import { companionProblems } from "../format/check.js";
 import { fileNameOf, pack } from "../format/pack.js";
 import { consoles, filesOf, fromRoot, text } from "./files.js";
 
-const ORGANISATION = "https://github.com/game-companion";
+const ORGANISATION = "https://github.com/Game-Companion";
 const SITE = "https://game-companion.github.io/game-companion/";
 const FONTS = [
   ["Bricolage Grotesque", "bricolage-grotesque", 700], ["Bricolage Grotesque", "bricolage-grotesque", 800],
