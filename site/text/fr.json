@@ -14,7 +14,7 @@
   "play1": "Récupérez le companion de votre jeu, un fichier qui finit par .companion.",
   "play2": "Mettez-le dans le dossier du jeu. Inutile de le renommer : il reconnaît le jeu à son contenu.",
   "play3": "Lancez le jeu dans un émulateur qui affiche les companions.",
-  "playNote": "Aucun émulateur ne les affiche encore dans une version normale. OmniRetro, une application Android, les a essayés dans des versions de test.",
+  "playNote": "OmniRetro, une application Android, les affiche depuis sa version 0.26.0, pour les jeux Mega Drive et Super Nintendo : <a href=\"https://neolao.github.io/OmniRetro/fr/\">obtenir OmniRetro</a>.",
   "listTitle": "Les premiers companions", "listNote": "Chacun a son dépôt, son auteur et sa licence.",
   "makeTitle": "Pour en créer un",
   "make": "Si vous savez écrire une page web, vous savez faire un companion. Dites où se trouve le nombre, puis affichez-le :",
