@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Simulator – Game Companion</title>
+<style>/*fonts*/
+/*theme*/
+/*simulator*/</style>
+</head>
+<body class="sim">
+<!--header-->
+<main class="bench">
+  <section class="controls" aria-label="Controls">
+    <h1>Simulator</h1>
+    <p>Runs a companion without a game. Nothing you choose leaves your computer.</p>
+    <h2>1. The companion</h2>
+    <label class="file">Folder<input type="file" id="folder" webkitdirectory></label>
+    <label class="file">.companion file<input type="file" id="packed" accept=".companion,.zip"></label>
+    <div id="examples"><span>Or try one:</span></div>
+    <div class="row"><button id="reload" disabled>Reload</button><button id="pack" disabled>Pack</button></div>
+    <h2>2. The game, if it reads its file</h2>
+    <label class="file">Game file<input type="file" id="rom"></label>
+    <p id="crc"></p>
+    <h2>3. Its memory</h2>
+    <label id="console-choice" hidden>Console <select id="console"></select></label>
+    <div class="row"><button id="pause" disabled>Pause</button>
+      <label><input type="checkbox" id="moving"> Move the values</label>
+      <label><input type="checkbox" id="cheats"> Allow cheats</label></div>
+    <div id="values"></div>
+  </section>
+  <section class="stage" aria-label="The companion">
+    <h2 id="title">No companion yet</h2>
+    <iframe id="page" title="The companion" sandbox="allow-scripts"></iframe>
+    <p>Pull the bottom right corner to try other sizes.</p>
+    <h2>Messages</h2>
+    <ol id="log" aria-live="polite"></ol>
+  </section>
+</main>
+<script type="module">/*script*/</script>
+</body>
+</html>

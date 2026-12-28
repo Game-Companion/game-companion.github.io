@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" font-family="sans-serif" font-size="15" role="img" aria-label="A change goes through four questions before the memory is written">
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#14213d"/></marker></defs>
+<rect width="900" height="250" rx="14" fill="#dfe6ee"/>
+<g fill="#fff" stroke="#14213d" stroke-width="2"><rect x="20" y="40" width="152" height="76" rx="8"/><rect x="202" y="40" width="152" height="76" rx="8"/><rect x="384" y="40" width="152" height="76" rx="8"/><rect x="566" y="40" width="152" height="76" rx="8"/></g>
+<rect x="748" y="40" width="132" height="76" rx="8" fill="#14213d"/>
+<g fill="#14213d" text-anchor="middle"><text x="96" y="74">Is the game</text><text x="96" y="95">running?</text><text x="278" y="74">Are its values</text><text x="278" y="95">declared?</text><text x="460" y="74">If it is a cheat,</text><text x="460" y="95">is it allowed?</text><text x="642" y="74">Is the game kept</text><text x="642" y="95">as it was?</text></g>
+<g fill="#fff" text-anchor="middle"><text x="814" y="74">Write it all,</text><text x="814" y="95">in one go</text></g>
+<g stroke="#14213d" stroke-width="2.5" marker-end="url(#b)"><path d="M173 78H198"/><path d="M355 78H380"/><path d="M537 78H562"/><path d="M719 78H744"/><path d="M96 118V170"/><path d="M278 118V170"/><path d="M460 118V170"/><path d="M642 118V170"/></g>
+<g fill="#b3330f" font-weight="bold" text-anchor="middle"><text x="96" y="196">paused</text><text x="278" y="196">not-declared</text><text x="460" y="196">cheats-off</text><text x="642" y="196">unavailable</text></g>
+<text x="20" y="230" fill="#14213d">A “no” refuses the whole change, and the companion gets this code.</text>
+</svg>

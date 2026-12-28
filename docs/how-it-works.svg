@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" font-family="sans-serif" font-size="16" role="img" aria-label="The emulator hands the memory of the game to the companion, and refuses every change the companion did not declare">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#14213d"/></marker></defs>
+<rect width="900" height="270" rx="14" fill="#dfe6ee"/>
+<g fill="#fff" stroke="#14213d" stroke-width="2"><rect x="24" y="60" width="210" height="150" rx="10"/><rect x="664" y="60" width="212" height="150" rx="10"/></g>
+<rect x="344" y="60" width="210" height="150" rx="10" fill="#14213d"/>
+<g fill="#14213d"><text x="44" y="92" font-weight="bold">The game</text><text x="44" y="122">runs as usual</text><text x="44" y="146">keeps its numbers</text><text x="44" y="170">in its memory</text>
+<text x="684" y="92" font-weight="bold">The companion</text><text x="684" y="122">a web page: it draws</text><text x="684" y="146">what it likes with</text><text x="684" y="170">those numbers</text></g>
+<g fill="#fff"><text x="364" y="92" font-weight="bold">The emulator</text><text x="364" y="122">reads the memory</text><text x="364" y="146">checks every change</text><text x="364" y="170">keeps the page in</text></g>
+<g stroke="#14213d" stroke-width="2.5" marker-end="url(#a)"><path d="M236 105H340"/><path d="M556 105H660"/><path d="M662 180H558"/><path d="M342 180H238"/></g>
+<g font-size="14" fill="#14213d" text-anchor="middle"><text x="289" y="95">bytes</text><text x="609" y="95">values</text><text x="609" y="202">a change</text><text x="289" y="202">if declared</text></g>
+</svg>

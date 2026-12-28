@@ -1,0 +1,82 @@
+# Make a companion
+
+You need a text editor and a browser. You do not need an emulator until the end.
+
+## 1. Start from the template
+
+Get the `template` folder ([template.zip](https://game-companion.github.io/game-companion/template.zip) on the site). It holds four files:
+
+| File | What it is for |
+|---|---|
+| `companion.json` | which game it is for, and where its numbers are in memory |
+| `index.html` | the page |
+| `style.css` | its look |
+| `companion.js` | what it does |
+
+## 2. Open it in the simulator
+
+Open the [simulator](https://game-companion.github.io/game-companion/simulator.html) and choose your folder. The page shows with a slider for each number: move one and the page follows, as if the game had changed it. After an edit, press **Reload**, or choose the folder again if your browser asks for it.
+
+## 3. Say which game it is for
+
+A game is recognised by the CRC32 of its file, not by its name. In the simulator, choose the file of your game: its CRC is shown, ready to copy. The file stays on your computer.
+
+```json
+"games": [{ "console": "supernintendo", "crc": "777AAC2F", "title": "A Link to the Past (USA)" }]
+```
+
+Versions of one game have different CRCs. List every one you have tried.
+
+## 4. Find the numbers
+
+First look for the work of others: search for the name of the game with "RAM map". Check the addresses yourself, since one source is often wrong. For the rank in F-Zero, three projects gave three different addresses.
+
+When nobody has written it down, use the [address finder](https://game-companion.github.io/game-companion/address-finder.companion):
+
+1. Copy `address-finder.companion` beside your game and give it the same name (`My game.sfc`, `My game.companion`).
+2. Start the game. Set the number you see on the screen and press Search.
+3. Play until the number changes, set it again, press Search again.
+4. Three or four times are usually enough to leave one address.
+
+Then name it in `companion.json`:
+
+```json
+"values": { "rank": { "at": "0x7E0DC8", "type": "u8" } }
+```
+
+## 5. Show them
+
+```js
+game.watch(["rank"], (values) => {
+  document.getElementById("rank").textContent = values.rank;
+});
+```
+
+The function is called once at first, then only when something changed.
+
+The page is wide and low under the picture, or narrow and tall beside it, and it changes when the phone turns. Try both with the corner of the page in the simulator.
+
+## 6. Act on the game, if you want to
+
+Declare what you change, then change it by name:
+
+```json
+"changes": {
+  "item": { "values": ["cursor", "held"] },
+  "heal": { "values": ["health"], "cheat": true }
+}
+```
+
+```js
+await game.change("item", { cursor: 2, held: 2 });
+```
+
+- Mark as `cheat` what the game does not let the player do. Swapping an item already owned is a shortcut. Filling the hearts is a cheat, and stays off until the player allows it.
+- Write only when the game is ready: not in a menu, a dialogue or a change of room. The Zelda example looks at the state of the game first.
+- Prefer the way the game does it. To fill the hearts, the Zelda example writes in the counter a fairy uses, and the game does the rest.
+
+## 7. Give it away
+
+In the simulator, press **Pack**: you get a `.companion` file. The player puts it in the folder of the game and starts the game.
+
+Never put pictures, sounds or text of a game in a companion. Draw your own, or read them from the player's own game with `game.rom`.

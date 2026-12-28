@@ -1,0 +1,19 @@
+:root { --shell: #dfe6ee; --paper: #f7f9fb; --line: #aab8c9; --ink: #14213d; --signal: #20535c; --alarm: #a83216; --lit: #f5c518; --text: "Atkinson Hyperlegible", sans-serif; --title: "Bricolage Grotesque", sans-serif; --mono: "Martian Mono", monospace; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--shell); color: var(--ink); font: 18px/1.55 var(--text); }
+h1, h2, h3 { font-family: var(--title); font-weight: 700; line-height: 1.12; text-wrap: balance; }
+a { color: var(--signal); text-underline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--alarm); outline-offset: 2px; }
+button, .button { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 0; border-radius: 8px; background: var(--ink); color: #fff; font: 700 16px var(--text); text-decoration: none; cursor: pointer; }
+button:hover, .button:hover { background: var(--signal); }
+button:disabled { background: var(--line); color: var(--ink); cursor: default; }
+input[type=checkbox] { width: 20px; height: 20px; vertical-align: -4px; accent-color: var(--signal); }
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 22px; max-width: 1240px; margin: 0 auto; padding: 14px 20px; }
+.top a { display: inline-block; padding: 8px 0; color: var(--ink); text-decoration: none; }
+.top a:hover, .top a[aria-current] { text-decoration: underline; text-decoration-thickness: 3px; }
+.top .name { margin-right: auto; font: 800 21px var(--title); }
+code { font: .84em var(--mono); overflow-wrap: anywhere; }
+pre { overflow: auto; padding: 18px; border-radius: 8px; background: var(--ink); color: #fff; line-height: 1.6; }
+pre code { font-size: 14px; overflow-wrap: normal; }
+@media (max-width: 620px) { .top { gap: 0 18px; font-size: 16px; } .top .name { width: 100%; } }

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Address finder</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="game.js"></script>
+</head>
+<body>
+  <p>Set the number the game shows now, press Search. Let it change in the game, and do it again.</p>
+  <div id="number">
+    <button data-step="-100">−100</button><button data-step="-10">−10</button><button data-step="-1">−1</button>
+    <output id="shown">0</output>
+    <button data-step="1">+1</button><button data-step="10">+10</button><button data-step="100">+100</button>
+  </div>
+  <div><button id="search">Search</button> <button id="restart">Start again</button></div>
+  <pre id="found" aria-live="polite"></pre>
+  <script src="search.js"></script>
+  <script src="finder.js"></script>
+</body>
+</html>

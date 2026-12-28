@@ -1,0 +1,12 @@
+{
+  "megadrive": {
+    "name": "Mega Drive / Genesis",
+    "byteOrder": "big",
+    "areas": [{ "name": "work RAM", "at": "0xFF0000", "size": 65536 }]
+  },
+  "supernintendo": {
+    "name": "Super Nintendo",
+    "byteOrder": "little",
+    "areas": [{ "name": "work RAM", "at": "0x7E0000", "size": 131072 }]
+  }
+}

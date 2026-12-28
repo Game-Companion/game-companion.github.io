@@ -1,0 +1,13 @@
+html, body { height: 100%; margin: 0; }
+body { display: flex; flex-direction: column; gap: 9px; box-sizing: border-box; padding: 12px; background: #20535c; color: #fff; font: bold 15px sans-serif; user-select: none; }
+header { display: flex; justify-content: space-between; }
+#hearts { color: #ffb3a1; font-size: 19px; line-height: 1; letter-spacing: 1px; }
+#road { height: 8px; border-radius: 4px; background: #123840; }
+#road i { display: block; width: 12px; height: 12px; margin-top: -2px; border-radius: 50%; background: #f5c518; position: relative; top: -2px; }
+#items { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; min-height: 48px; }
+button { min-height: 40px; padding: 0 6px; border: 0; border-radius: 8px; background: #2f7480; color: #fff; font: inherit; }
+button:focus-visible { outline: 3px solid #f5c518; outline-offset: 1px; }
+#items .held { background: #f5c518; color: #14213d; }
+#heal { background: #a83216; }
+#message { min-height: 17px; margin: 0; font-size: 13px; }
+.asleep { opacity: .55; }

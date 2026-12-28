@@ -1,0 +1,16 @@
+.bench { display: grid; grid-template-columns: minmax(280px, 380px) minmax(0, 1fr); gap: 32px; max-width: 1240px; margin: 0 auto; padding: 24px 20px 64px; }
+.bench h1 { font-size: 34px; margin: 0 0 8px; }
+.bench h2 { font-size: 19px; margin: 28px 0 10px; }
+.controls label { display: block; }
+.file { padding: 10px 12px; margin-bottom: 8px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; font-weight: 700; }
+.file input { display: block; width: 100%; margin-top: 6px; font: 14px var(--text); }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 10px 0; }
+#examples { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 12px 0; }
+#examples button { padding: 0 12px; }
+#values label { margin: 14px 0 0; font: 13px var(--mono); overflow-wrap: anywhere; }
+#values input { width: 100%; accent-color: var(--signal); }
+#page { display: block; width: 411px; height: 240px; min-width: 120px; min-height: 80px; max-width: 100%; border: 0; border-radius: 6px; background: #000; resize: both; overflow: auto; }
+.stage h2:first-child { margin-top: 0; }
+#log { padding-left: 0; list-style: none; font: 13px/1.6 var(--mono); max-height: 280px; overflow: auto; }
+#log .problem { color: var(--alarm); }
+@media (max-width: 760px) { .bench { grid-template-columns: minmax(0, 1fr); } .stage { order: -1; } }

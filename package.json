@@ -1,0 +1,24 @@
+{
+  "name": "game-companion",
+  "version": "0.1.0",
+  "description": "Small web pages shown beside a retro game, fed with its live memory",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build": "node tools/build.js",
+    "check": "node tools/check.js"
+  },
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^6.0.0",
+    "@fontsource/bricolage-grotesque": "^6.0.2",
+    "@fontsource/martian-mono": "^6.0.2",
+    "esbuild": "^0.28.2",
+    "fflate": "^0.8.4",
+    "marked": "^18.4.4"
+  }
+}

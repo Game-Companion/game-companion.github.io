@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="{{lang}}" data-pause="{{pause}}" data-play="{{play}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>{{title}}</title>
+<meta name="description" content="{{lead}}">
+<link rel="alternate" hreflang="{{otherLang}}" href="{{other}}">
+<link rel="stylesheet" href="{{root}}site.css">
+</head>
+<body>
+<!--header-->
+<main>
+  <section class="opening">
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+  </section>
+  <section class="device" aria-label="{{game}}, {{memory}}, {{companion}}">
+    <div class="screen">
+      <canvas id="demo-game" role="img" aria-label="{{gameLabel}}"></canvas>
+      <h2>{{game}}</h2>
+    </div>
+    <div class="hinge">
+      <dl>
+        <div><dt>{{hearts}}</dt><dd id="byte-hearts"></dd></div>
+        <div><dt>{{coins}}</dt><dd id="byte-coins"></dd></div>
+        <div><dt>{{item}}</dt><dd id="byte-item"></dd></div>
+        <div><dt>{{place}}</dt><dd id="byte-place"></dd></div>
+      </dl>
+      <h2>{{memory}}</h2>
+    </div>
+    <div class="screen">
+      <iframe id="demo-page" title="{{companion}}" sandbox="allow-scripts"></iframe>
+      <h2>{{companion}}</h2>
+    </div>
+    <div class="keys"><button id="demo-pause">{{pause}}</button><label><input type="checkbox" id="demo-cheats"> {{cheats}}</label></div>
+  </section>
+  <section class="try">
+    <h2>{{tryTitle}}</h2>
+    <ul>
+      <li><strong>{{try1}}</strong> {{try1more}}</li>
+      <li><strong>{{try2}}</strong> {{try2more}}</li>
+      <li><strong>{{try3}}</strong> {{try3more}}</li>
+    </ul>
+  </section>
+  <div class="two">
+    <section>
+      <h2>{{playTitle}}</h2>
+      <ol><li>{{play1}}</li><li>{{play2}}</li><li>{{play3}}</li></ol>
+      <p class="note">{{playNote}}</p>
+    </section>
+    <section>
+      <h2>{{listTitle}}</h2>
+      <ul class="list"><!--companions--></ul>
+      <p>{{listNote}}</p>
+    </section>
+  </div>
+  <section class="make">
+    <div>
+      <h2>{{makeTitle}}</h2>
+      <p>{{make}}</p>
+      <p class="links"><a class="button" href="{{root}}guide.html">{{guide}}</a> <a href="{{root}}simulator.html">{{simulator}}</a></p>
+    </div>
+    <pre><code>// companion.json
+"values": {
+  "coins": { "at": "0x7E0011", "type": "u8" }
+}
+
+// companion.js
+game.watch(["coins"], (values) => {
+  counter.textContent = values.coins;
+});</code></pre>
+  </section>
+  <section class="safe">
+    <h2>{{safeTitle}}</h2>
+    <p>{{safe}}</p>
+    <ul><li>{{safe1}}</li><li>{{safe2}}</li><li>{{safe3}}</li><li>{{safe4}}</li></ul>
+  </section>
+</main>
+<footer><p>{{draft}}</p></footer>
+<script type="module" src="{{root}}demo.js"></script>
+</body>
+</html>
