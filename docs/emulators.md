@@ -30,7 +30,7 @@ Every message is JSON text, and bytes are base64 text: it works in web views too
 | `{ call: "watch", id, watch, ranges, rate }` | sends the ranges at once, then when a byte changed, `rate` times a second at most |
 | `{ call: "unwatch", watch }` | stops. No answer |
 | `{ call: "read", id, ranges }` | answers with the bytes |
-| `{ call: "rom", id, start, size }` | answers with bytes of the file, 1 MB at most |
+| `{ call: "rom", id, start, size }` | answers with bytes of the file, 1 MB at most, counted after the header that `crc` leaves out |
 | `{ call: "change", id, name, writes }` | writes `[address, bytes]` pairs, or refuses |
 
 `ranges` is a list of `[address, size]`. Their bytes are sent one after the other, and all belong to the same frame.

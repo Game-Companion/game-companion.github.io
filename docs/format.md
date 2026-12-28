@@ -65,7 +65,7 @@ The emulator looks beside the game: first the file with the same name (`My game.
 | `await game.watch(names, callback, { rate })` | `callback(values, frame)` at first, then each time one changed. Resolves to a function that stops it |
 | `await game.watchMemory(ranges, callback, { rate })` | the same with the raw bytes of `[address, size]` ranges, all of the same frame |
 | `await game.read(ranges)` | the bytes of the ranges, once |
-| `await game.rom(start, size)` | bytes of the file of the game, 1 MB at most |
+| `await game.rom(start, size)` | bytes of the file of the game, 1 MB at most; `start` counts after the 512-byte header some old Super Nintendo files have |
 | `await game.change(name, { value: number })` | writes the numbers, all between the same two frames |
 | `game.on("pause", callback)`, `game.on("resume", callback)` | what happens to the game |
 
