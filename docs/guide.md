@@ -4,7 +4,7 @@ You need a text editor and a browser. You do not need an emulator until the end.
 
 ## 1. Start from the template
 
-Get the `template` folder ([template.zip](https://game-companion.github.io/game-companion/template.zip) on the site). It holds four files:
+Get the `template` folder ([template.zip](https://game-companion.github.io/template.zip) on the site). It holds four files:
 
 | File | What it is for |
 |---|---|
@@ -15,7 +15,7 @@ Get the `template` folder ([template.zip](https://game-companion.github.io/game-
 
 ## 2. Open it in the simulator
 
-Open the [simulator](https://game-companion.github.io/game-companion/simulator.html) and choose your folder. The page shows with a slider for each number: move one and the page follows, as if the game had changed it. After an edit, press **Reload**, or choose the folder again if your browser asks for it.
+Open the [simulator](https://game-companion.github.io/simulator.html) and choose your folder. The page shows with a slider for each number: move one and the page follows, as if the game had changed it. After an edit, press **Reload**, or choose the folder again if your browser asks for it.
 
 ## 3. Say which game it is for
 
@@ -31,7 +31,7 @@ Versions of one game have different CRCs. List every one you have tried.
 
 First look for the work of others: search for the name of the game with "RAM map". Check the addresses yourself, since one source is often wrong. For the rank in F-Zero, three projects gave three different addresses.
 
-When nobody has written it down, use the [address finder](https://game-companion.github.io/game-companion/address-finder.companion):
+When nobody has written it down, use the [address finder](https://game-companion.github.io/address-finder.companion):
 
 1. Copy `address-finder.companion` beside your game and give it the same name (`My game.sfc`, `My game.companion`).
 2. Start the game. Set the number you see on the screen and press Search.
