@@ -40,7 +40,7 @@
 
   function described(name) {
     const values = manifest.values || {};
-    if (!Object.hasOwn(values, name)) throw failure("invalid", `"${name}" is not in the values of companion.json`);
+    if (!Object.prototype.hasOwnProperty.call(values, name)) throw failure("invalid", `"${name}" is not in the values of companion.json`);
     return values[name];
   }
 
