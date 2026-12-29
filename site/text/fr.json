@@ -12,6 +12,8 @@
   "try3": "Touchez Soigner.", "try3more": "C'est refusé. Se soigner est une triche : elle attend votre autorisation.",
   "realTitle": "Avec un vrai jeu",
   "realAlt": "Miniplanets dans OmniRetro : la planète ronde du jeu à gauche ; à droite, son companion montre les clés, le temps, les vies et le niveau au-dessus d'une carte à plat de la planète, avec une flèche vers la prochaine clé",
+  "realCityAlt": "uCity dans OmniRetro : un coin de la ville dans le jeu à gauche ; à droite, son companion montre une carte de toute la ville avec sa taille, ses habitants, ses fonds et la date",
+  "realCity": "<a href=\"https://github.com/AntonioND/ucity\">uCity</a>, un jeu Game Boy Color gratuit d'Antonio Niño Díaz (GPL 3.0 ou ultérieure, médias CC BY-SA 4.0), dans OmniRetro. Le petit écran montre un coin de la ville ; <a href=\"https://github.com/Game-Companion/ucity\">son companion</a> la montre en entier.",
   "real": "<a href=\"https://sik.itch.io/miniplanets\">Miniplanets</a>, un jeu Mega Drive gratuit de Javier Degirolmo (licence zlib), dans OmniRetro. La planète tourne et cache son autre face ; <a href=\"https://github.com/Game-Companion/miniplanets\">son companion</a> la met à plat.",
   "playTitle": "Pour jouer avec",
   "play1": "Récupérez le companion de votre jeu, un fichier qui finit par .companion.",

@@ -21,6 +21,7 @@ main h2 { font-size: 32px; margin: 0 0 14px; }
 .try strong { display: block; font: 700 21px var(--title); }
 .real { padding: 0 0 44px; }
 .real figure { margin: 0; }
+.real figure + figure { margin-top: 44px; }
 .real img { display: block; width: 100%; height: auto; border-radius: 26px; }
 .real figcaption { margin-top: 14px; }
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: 40px 64px; padding: 44px 0; border-top: 3px solid var(--ink); }

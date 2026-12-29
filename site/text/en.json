@@ -12,6 +12,8 @@
   "try3": "Touch Heal.", "try3more": "It is refused. Healing is a cheat, so it waits until you allow it.",
   "realTitle": "With a real game",
   "realAlt": "Miniplanets in OmniRetro: the round planet of the game on the left; on the right, its companion shows the keys, time, lives and stage above a flat map of the planet, with an arrow to the next key",
+  "realCityAlt": "uCity in OmniRetro: a corner of the city in the game on the left; on the right, its companion shows a map of the whole city with its size, people, funds and date",
+  "realCity": "<a href=\"https://github.com/AntonioND/ucity\">uCity</a>, a free Game Boy Color game by Antonio Niño Díaz (GPL 3.0 or later, media CC BY-SA 4.0), in OmniRetro. The small screen shows one corner; <a href=\"https://github.com/Game-Companion/ucity\">its companion</a> shows the whole city.",
   "real": "<a href=\"https://sik.itch.io/miniplanets\">Miniplanets</a>, a free Mega Drive game by Javier Degirolmo (zlib licence), in OmniRetro. The planet turns and hides its other side; <a href=\"https://github.com/Game-Companion/miniplanets\">its companion</a> lays it flat.",
   "playTitle": "To play with one",
   "play1": "Get the companion of your game, a file ending in .companion.",

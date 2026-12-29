@@ -1,5 +1,6 @@
 [
   { "repository": "miniplanets", "name": "Miniplanets", "console": "megadrive", "en": "The whole planet on a map, and the way to the next key. The game is free", "fr": "Toute la planète sur une carte, et le chemin de la prochaine clé. Le jeu est gratuit" },
+  { "repository": "ucity", "name": "uCity", "console": "gameboycolor", "en": "The whole city on a map, its traffic and its problems. The game is free", "fr": "Toute la ville sur une carte, son trafic et ses problèmes. Le jeu est gratuit" },
   { "repository": "ecco-the-dolphin", "name": "Ecco the Dolphin", "console": "megadrive", "en": "Health, air and a map of the level", "fr": "Santé, air et carte du niveau" },
   { "repository": "f-zero", "name": "F-Zero", "console": "supernintendo", "en": "The course, your rank, speed and power", "fr": "Le circuit, votre place, la vitesse et l'énergie" },
   { "repository": "zelda-a-link-to-the-past", "name": "Zelda: A Link to the Past", "console": "supernintendo", "en": "Your items, one touch away", "fr": "Vos objets, à portée de doigt" }
