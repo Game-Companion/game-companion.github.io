@@ -90,6 +90,7 @@ write("index.html", home(english));
 write("fr/index.html", home(JSON.parse(text("site", "text", "fr.json"))));
 for (const name of ["guide", "format", "emulators"]) write(`${name}.html`, documentation(name));
 for (const picture of ["how-it-works.svg", "change.svg"]) cpSync(fromRoot("docs", picture), out(picture));
+cpSync(fromRoot("site", "miniplanets.webp"), out("miniplanets.webp"));
 for (const [, family, weight] of FONTS) cpSync(fontFile(family, weight), out(`fonts/${family}-${weight}.woff2`));
 for (const family of new Set(FONTS.map(([, one]) => one))) cpSync(fromRoot("node_modules", "@fontsource", family, "LICENSE"), out(`fonts/${family}-LICENSE.txt`));
 write("site.css", [fontRules((family, weight) => `fonts/${family}-${weight}.woff2`), text("site", "theme.css"), text("site", "site.css")].join("\n"));

@@ -2,6 +2,8 @@
 
 You need a text editor and a browser. You do not need an emulator until the end.
 
+To see a finished one first, take [Miniplanets](https://github.com/Game-Companion/miniplanets). The game is free: get it from [its author's page](https://sik.itch.io/miniplanets), put the companion beside it and play. Then read its folder `companion/`: it is short, and it shows how to name the numbers, read a whole map from memory and draw it. Change a colour, pack it again and see it in the game.
+
 ## 1. Start from the template
 
 Get the `template` folder ([template.zip](https://game-companion.github.io/template.zip) on the site). It holds four files:
