@@ -3,8 +3,8 @@ const $ = (id) => document.getElementById(id);
 let number = 0, kept = null;
 const given = [];
 
-function showFound(areaStart) {
-  const lines = kept.slice(0, LISTED).map(({ at, way }) => `0x${(areaStart + at).toString(16).toUpperCase()}  ${way.name}`);
+function showFound(areas) {
+  const lines = kept.slice(0, LISTED).map(({ at, way }) => `0x${addressOf(areas, at).toString(16).toUpperCase()}  ${way.name}`);
   $("found").textContent = [`Numbers given: ${given.join(", ")}`, `${kept.length} places left`, ...lines].join("\n");
 }
 
@@ -19,10 +19,10 @@ $("search").addEventListener("click", async () => {
   const asked = number;
   try {
     const { areas, byteOrder } = await game.info();
-    const [bytes] = await game.read([[areas[0].at, areas[0].size]]);
+    const [bytes] = await game.read(areas.map(({ at, size }) => [at, size]));
     kept = narrow(kept, bytes, asked, byteOrder === "big");
     given.push(asked);
-    showFound(areas[0].at);
+    showFound(areas);
   } catch (error) {
     $("found").textContent = `The memory could not be read: ${error.message}`;
   }

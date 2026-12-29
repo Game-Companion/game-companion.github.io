@@ -8,5 +8,18 @@
     "name": "Super Nintendo",
     "byteOrder": "little",
     "areas": [{ "name": "work RAM", "at": "0x7E0000", "size": 131072 }]
+  },
+  "gameboy": {
+    "name": "Game Boy",
+    "byteOrder": "little",
+    "areas": [{ "name": "work RAM", "at": "0xC000", "size": 8192 }]
+  },
+  "gameboycolor": {
+    "name": "Game Boy Color",
+    "byteOrder": "little",
+    "areas": [
+      { "name": "work RAM, banks 0 and 1", "at": "0xC000", "size": 8192 },
+      { "name": "work RAM, banks 2 to 7", "at": "0x10000", "size": 24576 }
+    ]
   }
 }

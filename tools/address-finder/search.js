@@ -13,6 +13,17 @@ function digits(byte) {
   return tens < 10 && ones < 10 ? tens * 10 + ones : -1;
 }
 
+/** The address on the console of a place counted from the start of its `areas`, put one after the other. */
+function addressOf(areas, place) {
+  let rest = place;
+  const area = areas.find(({ size }) => {
+    if (rest < size) return true;
+    rest -= size;
+    return false;
+  });
+  return area.at + rest;
+}
+
 /** The places that hold `number` now, among those `kept` by the searches before (null at the first). */
 function narrow(kept, bytes, number, isBig) {
   if (kept) return kept.filter(({ at, way }) => way.read(bytes, at, isBig) === number);

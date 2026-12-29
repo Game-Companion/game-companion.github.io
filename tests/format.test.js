@@ -34,6 +34,18 @@ test("names each mistake of companion.json", () => {
   for (const [edit, expected] of cases) assert.match(problemsOf(edit).join("\n"), expected);
 });
 
+test("a value of the Game Boy Color is in one of its two areas", () => {
+  const problemsAt = (at, type = "u8", console = "gameboycolor") => problemsOf((m) => {
+    m.games = [{ console, crc: "00000000" }];
+    m.values = { coins: { at, type } };
+    m.changes = {};
+  });
+  for (const at of ["0xC000", "0xDFFF", "0x10000", "0x15FFF"]) assert.deepEqual(problemsAt(at), []);
+  for (const at of ["0xBFFF", "0xE000", "0xFFFF", "0x16000"]) assert.match(problemsAt(at).join(), /outside the memory of the Game Boy Color/);
+  assert.match(problemsAt("0xDFFF", "u16").join(), /outside/);
+  assert.match(problemsAt("0x10000", "u8", "gameboy").join(), /outside the memory of the Game Boy$/);
+});
+
 test("says when nothing can be read", () => {
   assert.match(companionProblems(new Map(), consoles).problems.join("\n"), /companion.json is missing/);
   const broken = new Map([["companion.json", new TextEncoder().encode("{")]]);
@@ -61,8 +73,8 @@ test("names a file after the companion", () => {
 test("the documentation lists the consoles of consoles.json", () => {
   const rows = text("docs", "format.md").split("<!-- consoles -->")[1].split("## ")[0].split("\n").filter((line) => line.startsWith("| `"));
   const expected = Object.entries(consoles).map(([id, one]) => {
-    const [area] = one.areas;
-    return `| \`${id}\` | ${one.name} | ${one.byteOrder} | ${area.name}, \`${area.at}\`, ${area.size / 1024} KB |`;
+    const memory = one.areas.map((area) => `${area.name}, \`${area.at}\`, ${area.size / 1024} KB`).join("; ");
+    return `| \`${id}\` | ${one.name} | ${one.byteOrder} | ${memory} |`;
   });
   assert.deepEqual(rows, expected);
 });

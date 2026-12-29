@@ -56,6 +56,10 @@ The emulator looks beside the game: first the file with the same name (`My game.
 |---|---|---|---|
 | `megadrive` | Mega Drive / Genesis | big | work RAM, `0xFF0000`, 64 KB |
 | `supernintendo` | Super Nintendo | little | work RAM, `0x7E0000`, 128 KB |
+| `gameboy` | Game Boy | little | work RAM, `0xC000`, 8 KB |
+| `gameboycolor` | Game Boy Color | little | work RAM, banks 0 and 1, `0xC000`, 8 KB; work RAM, banks 2 to 7, `0x10000`, 24 KB |
+
+The Game Boy Color shows its banks 1 to 7 one at a time at `0xD000`. Here each has its own place, whichever the game uses now: bank 1 stays at `0xD000`, bank 2 is at `0x10000`, bank 3 at `0x11000`, and so on up to bank 7 at `0x15000`. RetroAchievements numbers them the same way.
 
 ## The API
 
