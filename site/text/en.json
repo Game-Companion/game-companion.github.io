@@ -19,7 +19,7 @@
   "play1": "Get the companion of your game, a file ending in .companion.",
   "play2": "Put it in the folder of the game. No need to rename it: it recognises the game by its content.",
   "play3": "Start the game in an emulator that shows companions.",
-  "playNote": "OmniRetro, an Android frontend, shows them since its version 0.26.0: <a href=\"https://neolao.github.io/OmniRetro/\">get OmniRetro</a>.",
+  "playNote": "OmniRetro, an Android frontend, shows them since its version 0.26.0: <a href=\"https://omniretro.github.io/\">get OmniRetro</a>.",
   "listTitle": "The first companions", "listNote": "Each one has its own repository, its own author and its own licence.",
   "makeTitle": "To make one",
   "make": "If you can write a web page, you can make a companion. Say where the number is, then show it:",

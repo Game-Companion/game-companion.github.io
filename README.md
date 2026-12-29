@@ -4,7 +4,7 @@ A companion is a small web page shown beside a retro game: a map, a health gauge
 
 This project holds the format of these pages, so that one companion works in every emulator that follows it.
 
-**Draft.** Version 1 may still change. [OmniRetro](https://neolao.github.io/OmniRetro/), an Android frontend, shows companions since its version 0.26.0, on two consoles.
+**Draft.** Version 1 may still change. [OmniRetro](https://omniretro.github.io/), an Android frontend, shows companions since its version 0.26.0, on two consoles.
 
 ![The emulator hands the memory of the game to the companion, and refuses every change the companion did not declare](docs/how-it-works.svg)
 
