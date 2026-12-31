@@ -63,10 +63,10 @@ Content-Security-Policy: sandbox allow-scripts; default-src 'self' data: blob:; 
 
 - Add `X-Content-Type-Options: nosniff`, `X-DNS-Prefetch-Control: off` and `Access-Control-Allow-Origin: *`. In the sandbox a page has no origin, and could not load its own files without the last one.
 - Refuse every request that is not a file of the zip, and every change of page.
-- Remove WebRTC: this policy does not cover it, and it reaches the network. Put this line at the start of every script file you serve, on the same line as the script so that error line numbers stay right:
+- Remove WebRTC: this policy does not cover it, and it reaches the network. Have the web view run this line before any script of any page or frame. On Android, that is `WebViewCompat.addDocumentStartJavaScript` with `"*"` as origin:
 
 ```js
 for(const n of['RTCPeerConnection','webkitRTCPeerConnection'])Object.defineProperty(globalThis,n,{value:undefined});
 ```
 
-In the trials, a page made to escape got messages out through WebRTC until both the sandbox and this line were there. After that it sent nothing from an Android web view of version 83. It has not been tried in a recent Android web view.
+Do not put that line at the start of the scripts you serve instead: a page can undo it. When the web view has no way to run it first (`DOCUMENT_START_SCRIPT` is not supported), show no companion and tell the player why. Tried in Android web views 83, which does not support it, and 143.
