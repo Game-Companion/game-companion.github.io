@@ -33,6 +33,11 @@ function largestOf(value) {
   return Math.min(65535, (2 ** bits - 1) / 2 ** (value.shift || 0));
 }
 
+function titleOf({ name, version }) {
+  if (version === undefined) return name;
+  return `${name} ${version}`;
+}
+
 function addSlider(name, value) {
   const label = document.createElement("label"), input = document.createElement("input");
   const max = value.max ?? largestOf(value);
@@ -99,7 +104,7 @@ function open(given) {
   }
   ({ manifest } = checked);
   files = given;
-  $("title").textContent = manifest.name;
+  $("title").textContent = titleOf(manifest);
   chooseConsole();
   start();
   log("Right: an emulator would take it.");

@@ -5,6 +5,7 @@ export const MAX_FILE_BYTES = 8 * 1024 * 1024;
 export const MAX_TOTAL_BYTES = 32 * 1024 * 1024;
 const BYTE_ORDERS = ["big", "little"];
 const ADDRESS = /^0x[0-9a-f]+$/i;
+const VERSION = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)$/;
 
 const isObject = (thing) => typeof thing === "object" && thing !== null && !Array.isArray(thing);
 
@@ -61,12 +62,25 @@ function changeProblems(name, change, values) {
     .map((value) => `change "${name}": "${value}" is not in "values"`);
 }
 
+/** Any address is right: an emulator ignores the ones it cannot follow. */
+function updateProblems({ version, updates }) {
+  const problems = [];
+  if (version !== undefined && !(typeof version === "string" && VERSION.test(version))) {
+    problems.push('"version" must be three numbers, such as "1.0.2"');
+  }
+  if (updates === undefined) return problems;
+  if (typeof updates !== "string" || !URL.canParse(updates)) problems.push('"updates" must be an address, such as "https://github.com/you/your-companion"');
+  if (version === undefined) problems.push('"updates" needs a "version", to know what is newer');
+  return problems;
+}
+
 /** Everything wrong in a companion.json, one sentence each. Empty when it is right. */
 export function manifestProblems(manifest, consoles) {
   if (!isObject(manifest)) return ["companion.json must hold an object"];
   const problems = [];
   if (manifest.api !== 1) problems.push('"api" must be 1');
   if (typeof manifest.name !== "string" || !manifest.name) problems.push('"name" is missing');
+  problems.push(...updateProblems(manifest));
   problems.push(...gameProblems(manifest.games, consoles));
   const values = manifest.values === undefined ? {} : manifest.values;
   if (!isObject(values)) return [...problems, '"values" must be an object'];

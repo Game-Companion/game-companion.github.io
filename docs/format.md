@@ -18,6 +18,8 @@ The emulator looks beside the game: first the file with the same name (`My game.
 |---|---|
 | `api` | `1` |
 | `name` | the name of the companion |
+| `version` | optional: three numbers, such as `"1.0.2"`. The highest is the newest |
+| `updates` | optional: the address where newer versions are found. Any address: each emulator follows the ones it knows and ignores the others. It needs a `version` |
 | `author`, `license`, `credits` | text, free |
 | `games` | the games it is for. Empty for a tool that works with any game: it is then found only by its file name |
 | `values` | the numbers of the game, by the name you give them |

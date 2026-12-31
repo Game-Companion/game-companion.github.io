@@ -1,6 +1,8 @@
 {
   "api": 1,
   "name": "My companion",
+  "version": "1.0.0",
+  "updates": "https://github.com/you/your-companion",
   "author": "Your name",
   "license": "MIT",
   "games": [{ "console": "supernintendo", "crc": "00000000", "title": "My game (Europe)" }],

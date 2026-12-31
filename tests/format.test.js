@@ -28,10 +28,24 @@ test("names each mistake of companion.json", () => {
     [(m) => { m.values.coins.at = "7E0010"; }, /must look like/],
     [(m) => { m.values.coins.at = "0x7FFFFF"; }, /outside the memory of the Super Nintendo/],
     [(m) => { m.values.coins.byteOrder = "middle"; }, /"byteOrder" must be/],
+    [(m) => { m.version = "1.0"; }, /"version" must be three numbers/],
+    [(m) => { m.version = 1; }, /"version" must be three numbers/],
+    [(m) => { m.version = "v1.0.0"; }, /"version" must be three numbers/],
+    [(m) => { m.updates = "my page"; }, /"updates" must be an address/],
+    [(m) => { m.updates = 3; }, /"updates" must be an address/],
+    [(m) => { delete m.version; }, /"updates" needs a "version"/],
     [(m) => { m.changes.heal.values = ["life"]; }, /"life" is not in "values"/],
     [(m) => { m.changes.heal.values = []; }, /must be a list of names/],
   ];
   for (const [edit, expected] of cases) assert.match(problemsOf(edit).join("\n"), expected);
+});
+
+test("a companion says where its newer versions are, at any address, or says nothing", () => {
+  for (const updates of ["https://github.com/a/b", "https://gitlab.com/a/b", "https://example.org/versions.rss"]) {
+    assert.deepEqual(problemsOf((m) => { m.updates = updates; }), []);
+  }
+  assert.deepEqual(problemsOf((m) => { delete m.updates; }), []);
+  assert.deepEqual(problemsOf((m) => { delete m.updates; delete m.version; }), []);
 });
 
 test("a value of the Game Boy Color is in one of its two areas", () => {

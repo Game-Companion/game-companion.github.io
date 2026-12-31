@@ -21,6 +21,15 @@ What an emulator does to run companions. `simulator/host.js` is a small working 
 }
 ```
 
+## Look for a newer version
+
+A companion may give its `version` and, in `updates`, the address where newer ones are found. You do not have to use them.
+
+- Follow the addresses you know, and ignore the others without a word: an author may write any address.
+- For a GitHub repository, `https://github.com/owner/name`: take the latest release. Its tag is `v` and the version, and the companion is its `.companion` file.
+- Compare the three numbers one by one: 1.0.10 is newer than 1.0.9.
+- A downloaded companion is a file from a stranger, like the first one: check it the same way.
+
 ## Answer it
 
 Every message is JSON text, and bytes are base64 text: it works in web views too old to pass binary data. Addresses are numbers, on the console. Bytes are in the order the console has them, whatever the core does inside: some cores swap them two by two.

@@ -81,4 +81,11 @@ await game.change("item", { cursor: 2, held: 2 });
 
 In the simulator, press **Pack**: you get a `.companion` file. The player puts it in the folder of the game and starts the game.
 
+To let players know of your next versions, write a `version` and the address where you publish them, `updates`, in `companion.json`. Any address is allowed, and each emulator follows the ones it knows. On GitHub, give the address of the repository. Then, for each new version:
+
+1. Raise `version`, for example from `1.0.0` to `1.0.1`.
+2. Publish a release whose tag is `v` and that number, `v1.0.1`, with the `.companion` file attached.
+
+The two must be the same, or players would be offered an update they already have. In a copy of this project, `npm run check -- --tag v1.0.1 my-folder` compares them and packs the file.
+
 Never put pictures, sounds or text of a game in a companion. Draw your own, or read them from the player's own game with `game.rom`.
