@@ -28,9 +28,6 @@ main h2 { font-size: 32px; margin: 0 0 14px; }
 .two ol { padding-left: 1.3em; }
 .two li { margin-bottom: 8px; }
 .note { padding: 14px 16px; background: var(--lit); border-radius: 8px; }
-.list { margin: 0; padding: 0; list-style: none; }
-.list a { font: 700 21px var(--title); }
-.list span { display: block; }
 .make { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 64px; align-items: center; padding: 44px 0; border-top: 3px solid var(--ink); }
 .make > * { min-width: 0; }
 .links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; }

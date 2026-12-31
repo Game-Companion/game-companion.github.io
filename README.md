@@ -4,7 +4,7 @@ A companion is a small web page shown beside a retro game: a map, a health gauge
 
 This project holds the format of these pages, so that one companion works in every emulator that follows it.
 
-**Draft.** Version 1 may still change. [OmniRetro](https://omniretro.github.io/), an Android frontend, shows companions since its version 0.26.0, on two consoles.
+**Draft.** Version 1 may still change. [OmniRetro](https://omniretro.github.io/), an Android frontend, shows companions since its version 0.26.0.
 
 ![The emulator hands the memory of the game to the companion, and refuses every change the companion did not declare](docs/how-it-works.svg)
 
@@ -25,7 +25,7 @@ This project holds the format of these pages, so that one companion works in eve
 - `format/`: the known consoles and the rules a companion must follow.
 - `site/`: the public site, with a small home-made game to show a companion live.
 
-Each companion has a repository of its own: `ecco-the-dolphin`, `f-zero`, `zelda-a-link-to-the-past`. The site lists them from `site/companions.json`.
+Each companion has a repository of its own in [the organisation](https://github.com/orgs/Game-Companion/repositories).
 
 ## Work on it
 

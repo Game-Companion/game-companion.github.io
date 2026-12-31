@@ -6,7 +6,6 @@ import { companionProblems } from "../format/check.js";
 import { fileNameOf, pack } from "../format/pack.js";
 import { consoles, filesOf, fromRoot, text } from "./files.js";
 
-const ORGANISATION = "https://github.com/Game-Companion";
 const SITE = "https://game-companion.github.io/";
 const FONTS = [
   ["Bricolage Grotesque", "bricolage-grotesque", 700], ["Bricolage Grotesque", "bricolage-grotesque", 800],
@@ -48,13 +47,11 @@ function header(words, current) {
 }
 
 function home(words) {
-  const companions = JSON.parse(text("site", "companions.json")).map((one) => (
-    `<li><a href="${ORGANISATION}/${one.repository}">${one.name}</a><span>${consoles[one.console].name}. ${one[words.lang]}.</span></li>`));
   const filled = text("site", "home.html").replace(/\{\{(\w+)\}\}/g, (whole, key) => {
     if (!(key in words)) throw new Error(`site/text/${words.lang}.json has no "${key}"`);
     return words[key];
   });
-  return filled.replace("<!--header-->", header(words)).replace("<!--companions-->", companions.join("\n"));
+  return filled.replace("<!--header-->", header(words));
 }
 
 function documentation(name) {

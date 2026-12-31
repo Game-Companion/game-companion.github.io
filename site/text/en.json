@@ -20,7 +20,7 @@
   "play2": "Put it in the folder of the game. No need to rename it: it recognises the game by its content.",
   "play3": "Start the game in an emulator that shows companions.",
   "playNote": "OmniRetro, an Android frontend, shows them since its version 0.26.0: <a href=\"https://omniretro.github.io/\">get OmniRetro</a>.",
-  "listTitle": "The first companions", "listNote": "Each one has its own repository, its own author and its own licence.",
+  "findTitle": "To find one", "find": "Each companion has its page on GitHub, with its file to download, its author and its licence.", "findLink": "See the companions",
   "makeTitle": "To make one",
   "make": "If you can write a web page, you can make a companion. Say where the number is, then show it:",
   "guide": "Read the guide", "simulator": "Open the simulator", "format": "The format", "emulators": "For emulators", "home": "Home",

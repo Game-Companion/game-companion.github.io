@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { Road } from "../site/demo/road.js";
-import { consoles, text } from "../tools/files.js";
+import { text } from "../tools/files.js";
 
 const pen = new Proxy({}, { get: () => () => {}, set: () => true });
 const playing = () => {
@@ -13,10 +13,6 @@ const run = (road, frames) => { for (let frame = 0; frame < frames; frame++) roa
 test("the two languages have the same texts", () => {
   const [en, fr] = ["en", "fr"].map((lang) => JSON.parse(text("site", "text", `${lang}.json`)));
   assert.deepEqual(Object.keys(fr), Object.keys(en));
-});
-
-test("every listed companion is for a known console, in both languages", () => {
-  for (const one of JSON.parse(text("site", "companions.json"))) assert.ok(consoles[one.console] && one.en && one.fr, one.name);
 });
 
 test("the game of the page picks up coins, and slimes hurt only with the lantern", () => {
