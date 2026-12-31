@@ -11,6 +11,6 @@ document.getElementById("heal").addEventListener("click", async () => {
     await game.change("heal", { health: 20 });
     show("message", "");
   } catch (error) {
-    show("message", error.code === "cheats-off" ? "Turn the cheats on first." : error.message);
+    show("message", error.message);
   }
 });

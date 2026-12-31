@@ -20,9 +20,9 @@ function toBase64(bytes) {
 const fromBase64 = (text) => Uint8Array.from(atob(text), (letter) => letter.charCodeAt(0));
 
 export class SimulatedHost {
-  /** `cheatsAllowed` is asked at each cheat; `onChange` is told each change done; `onRefusal` each refusal. */
-  constructor({ manifest, consoleId, console, crc, rom, cheatsAllowed, onChange, onRefusal }) {
-    Object.assign(this, { manifest, consoleId, console, crc, rom, cheatsAllowed, onChange, onRefusal });
+  /** `onChange` is told each change done; `onRefusal` each refusal. */
+  constructor({ manifest, consoleId, console, crc, rom, onChange, onRefusal }) {
+    Object.assign(this, { manifest, consoleId, console, crc, rom, onChange, onRefusal });
     this.areas = console.areas.map(({ name, at, size }) => ({ name, at: Number(at), size, bytes: new Uint8Array(size) }));
     this.watches = new Map();
     this.paused = false;
@@ -139,7 +139,7 @@ export class SimulatedHost {
     const changes = this.manifest.changes || {};
     if (!Object.hasOwn(changes, name)) throw new Refusal("not-declared", `"${name}" is not in the changes of companion.json`);
     if (this.paused) throw new Refusal("paused", "the game is paused");
-    const { values, cheat } = changes[name];
+    const { values } = changes[name];
     const allowed = values.map((value) => this.manifest.values[value]);
     const decoded = writes.map(([address, data]) => {
       const bytes = fromBase64(data);
@@ -147,7 +147,6 @@ export class SimulatedHost {
       if (!isAllowed) throw new Refusal("not-declared", `"${name}" does not name 0x${address.toString(16).toUpperCase()}`);
       return [address, bytes];
     });
-    if (cheat && !this.cheatsAllowed()) throw new Refusal("cheats-off", "cheats are off");
     for (const [address, bytes] of decoded) this.at(address, bytes.length).set(bytes);
     this.onChange(name);
   }

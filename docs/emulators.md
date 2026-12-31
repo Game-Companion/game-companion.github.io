@@ -44,10 +44,10 @@ Every message is JSON text, and bytes are base64 text: it works in web views too
 
 ## Before you write anything
 
-![A change goes through four questions before the memory is written](change.svg)
+![A change goes through three questions before the memory is written](change.svg)
 
 - Compare each write with `companion.json` **in the emulator**: both its address and its size must be those of a value the change names. The page cannot be trusted to do it.
-- A cheat is refused until the player allows it, for this game. OmniRetro puts that in its pause menu.
+- Ask the player for no permission: a cheat is a change like another. `companion.json` files made before may carry a field `cheat`: ignore it.
 - Keep the state of the game before the first change, and let the player go back to it.
 - Apply all the writes of a change between the same two frames, or none.
 

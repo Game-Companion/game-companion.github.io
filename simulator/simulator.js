@@ -72,7 +72,6 @@ function start() {
     console: consoles[consoleId],
     crc: crc || (firstGame ? firstGame.crc : "00000000"),
     rom,
-    cheatsAllowed: () => $("cheats").checked,
     onChange: (name) => {
       log(`Change done: ${name}`);
       for (const slider of sliders) slider.refresh();

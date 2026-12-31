@@ -5,11 +5,11 @@
   "lead": "A companion is a small web page shown beside the game: a map, your items, your health. Try this one. The game really runs, and the page beside it really reads it.",
   "game": "The game", "memory": "Its memory", "companion": "The companion", "gameLabel": "A small hero walks along a road, picks up coins and meets slimes",
   "hearts": "hearts", "coins": "coins", "item": "item", "place": "place",
-  "pause": "Pause", "play": "Play", "cheats": "Allow cheats",
+  "pause": "Pause", "play": "Play",
   "tryTitle": "Three things to try",
   "try1": "Watch a coin.", "try1more": "The hero picks it up, one byte changes in memory, and the companion shows it.",
   "try2": "Touch Lantern.", "try2more": "The companion writes the item, and the game obeys: when night falls, the hero has light. But the slimes now hurt.",
-  "try3": "Touch Heal.", "try3more": "It is refused. Healing is a cheat, so it waits until you allow it.",
+  "try3": "Touch Heal.", "try3more": "The companion writes five hearts in memory, and the hero is healed at once.",
   "realTitle": "With a real game",
   "realAlt": "Miniplanets in OmniRetro: the round planet of the game on the left; on the right, its companion shows the keys, time, lives and stage above a flat map of the planet, with an arrow to the next key",
   "realCityAlt": "uCity in OmniRetro: a corner of the city in the game on the left; on the right, its companion shows a map of the whole city with its size, people, funds and date",
@@ -28,7 +28,7 @@
   "safe": "A companion is made by someone you do not know. So the emulator keeps it in:",
   "safe1": "It cannot reach the Internet, nor your files.",
   "safe2": "It changes only what it declared, and the emulator checks each time.",
-  "safe3": "It cheats only if you allow it, for that game.",
+  "safe3": "What it changes can be undone: the emulator keeps the game as it was before, and you can go back to it until you leave the game.",
   "safe4": "It holds nothing of the game: its pictures come from your own copy.",
   "draft": "Version 1 is a draft and may still change."
 }

@@ -46,7 +46,6 @@ The emulator looks beside the game: first the file with the same name (`My game.
 | Field | What it holds |
 |---|---|
 | `values` | the names of the values it may write. Nothing else can be written |
-| `cheat` | `true` when the game does not let the player do it |
 
 ### Consoles
 
@@ -83,7 +82,6 @@ The error has a `code`, to test, and a `message`, to read.
 |---|---|
 | `invalid` | an address outside the memory, a number too big, a wrong name |
 | `not-declared` | the change, or one of its values, is not in `companion.json` |
-| `cheats-off` | the player has not allowed cheats |
 | `paused` | the game is paused |
 | `unavailable` | the game cannot answer now |
 

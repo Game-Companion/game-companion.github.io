@@ -65,7 +65,7 @@ Declare what you change, then change it by name:
 ```json
 "changes": {
   "item": { "values": ["cursor", "held"] },
-  "heal": { "values": ["health"], "cheat": true }
+  "heal": { "values": ["health"] }
 }
 ```
 
@@ -73,7 +73,7 @@ Declare what you change, then change it by name:
 await game.change("item", { cursor: 2, held: 2 });
 ```
 
-- Mark as `cheat` what the game does not let the player do. Swapping an item already owned is a shortcut. Filling the hearts is a cheat, and stays off until the player allows it.
+- A change can be a shortcut, such as swapping an item already owned, or a cheat, such as filling the hearts. Both work the same way, and nothing asks the player first: change the game only when the player touches something.
 - Write only when the game is ready: not in a menu, a dialogue or a change of room. The Zelda example looks at the state of the game first.
 - Prefer the way the game does it. To fill the hearts, the Zelda example writes in the counter a fairy uses, and the game does the rest.
 

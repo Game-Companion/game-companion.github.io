@@ -9,6 +9,6 @@
     "coins": { "at": "0x7E0102", "type": "u16", "max": 999 }
   },
   "changes": {
-    "heal": { "values": ["health"], "cheat": true }
+    "heal": { "values": ["health"] }
   }
 }

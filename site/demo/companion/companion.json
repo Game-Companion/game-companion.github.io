@@ -12,6 +12,6 @@
   },
   "changes": {
     "take": { "values": ["item"] },
-    "heal": { "values": ["hearts"], "cheat": true }
+    "heal": { "values": ["hearts"] }
   }
 }

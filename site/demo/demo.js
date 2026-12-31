@@ -19,7 +19,6 @@ const host = new SimulatedHost({
   console: consoles.supernintendo,
   crc: "00000000",
   rom: null,
-  cheatsAllowed: () => $("demo-cheats").checked,
   onChange: () => {},
   onRefusal: () => {},
 });

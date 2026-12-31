@@ -5,11 +5,11 @@
   "lead": "Un companion est une petite page web affichée à côté du jeu : une carte, vos objets, votre santé. Essayez celui-ci. Le jeu tourne vraiment, et la page à côté lit vraiment ce qui s'y passe.",
   "game": "Le jeu", "memory": "Sa mémoire", "companion": "Le companion", "gameLabel": "Un petit héros marche sur une route, ramasse des pièces et croise des slimes",
   "hearts": "cœurs", "coins": "pièces", "item": "objet", "place": "position",
-  "pause": "Pause", "play": "Reprendre", "cheats": "Autoriser les triches",
+  "pause": "Pause", "play": "Reprendre",
   "tryTitle": "Trois choses à essayer",
   "try1": "Regardez une pièce.", "try1more": "Le héros la ramasse, un octet change en mémoire, et le companion l'affiche.",
   "try2": "Touchez Lanterne.", "try2more": "Le companion écrit l'objet et le jeu obéit : quand la nuit tombe, le héros y voit clair. Mais les slimes le blessent.",
-  "try3": "Touchez Soigner.", "try3more": "C'est refusé. Se soigner est une triche : elle attend votre autorisation.",
+  "try3": "Touchez Soigner.", "try3more": "Le companion écrit cinq cœurs en mémoire, et le héros est guéri aussitôt.",
   "realTitle": "Avec un vrai jeu",
   "realAlt": "Miniplanets dans OmniRetro : la planète ronde du jeu à gauche ; à droite, son companion montre les clés, le temps, les vies et le niveau au-dessus d'une carte à plat de la planète, avec une flèche vers la prochaine clé",
   "realCityAlt": "uCity dans OmniRetro : un coin de la ville dans le jeu à gauche ; à droite, son companion montre une carte de toute la ville avec sa taille, ses habitants, ses fonds et la date",
@@ -28,7 +28,7 @@
   "safe": "Un companion est fait par quelqu'un que vous ne connaissez pas. L'émulateur le tient donc enfermé :",
   "safe1": "Il n'atteint ni Internet, ni vos fichiers.",
   "safe2": "Il ne change que ce qu'il a annoncé, et l'émulateur vérifie à chaque fois.",
-  "safe3": "Il ne triche que si vous l'autorisez, pour ce jeu.",
+  "safe3": "Il n'agit pas sans retour : l'émulateur garde le jeu tel qu'il était avant, et vous pouvez y revenir tant que vous ne l'avez pas quitté.",
   "safe4": "Il ne contient rien du jeu : ses images viennent de votre propre copie.",
   "draft": "La version 1 est un brouillon et peut encore changer."
 }

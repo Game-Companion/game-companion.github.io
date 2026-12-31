@@ -1,7 +1,7 @@
 const IN_FRENCH = /^fr/i.test(document.documentElement.lang);
 const TEXT = IN_FRENCH
-  ? { items: ["Épée", "Bouclier", "Lanterne"], heal: "Soigner", coins: "Pièces :", hearts: "cœurs", off: "Autorisez d'abord les triches." }
-  : { items: ["Sword", "Shield", "Lantern"], heal: "Heal", coins: "Coins:", hearts: "hearts", off: "Allow the cheats first." };
+  ? { items: ["Épée", "Bouclier", "Lanterne"], heal: "Soigner", coins: "Pièces :", hearts: "cœurs" }
+  : { items: ["Sword", "Shield", "Lantern"], heal: "Heal", coins: "Coins:", hearts: "hearts" };
 const FULL = 5;
 const $ = (id) => document.getElementById(id);
 
@@ -10,7 +10,7 @@ async function change(name, numbers) {
     await game.change(name, numbers);
     $("message").textContent = "";
   } catch (error) {
-    $("message").textContent = error.code === "cheats-off" ? TEXT.off : error.message;
+    $("message").textContent = error.message;
   }
 }
 

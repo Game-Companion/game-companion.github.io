@@ -9,7 +9,7 @@ const manifest = {
     score: { at: "0x7E0014", type: "u32", byteOrder: "big" },
     hearts: { at: "0x7E0018", type: "u8" },
   },
-  changes: { buy: { values: ["coins", "speed", "score"] }, heal: { values: ["hearts"], cheat: true } },
+  changes: { buy: { values: ["coins", "speed", "score"] }, heal: { values: ["hearts"] } },
 };
 
 function open(t, options, consoleId = "supernintendo", given = manifest) {
@@ -82,11 +82,8 @@ test("refuses what was not declared, and writes nothing of it", async (t) => {
   assert.equal(host.getValue("coins"), 0);
 });
 
-test("refuses a cheat until it is allowed, and any change during a pause", async (t) => {
-  let isAllowed = false;
-  const { game, host } = open(t, { cheatsAllowed: () => isAllowed });
-  await assert.rejects(game.change("heal", { hearts: 5 }), { code: "cheats-off" });
-  isAllowed = true;
+test("writes a change at once, and refuses any during a pause", async (t) => {
+  const { game, host } = open(t);
   await game.change("heal", { hearts: 5 });
   assert.equal(host.getValue("hearts"), 5);
   host.setPaused(true);
